@@ -9,7 +9,7 @@ RO Usage: 5h 62% · resets 3:40pm   Week 31% · resets Mon 9am   Context 34%  [S
 As things get tight:
 
 ```
-RO Usage: 5h 78% · hits limit ~3:05pm, 35m before reset   Week 31% · resets Mon 9am   Context 72%  [Save to NOTES.md]
+RO Usage: 5h 78% · ~3:05pm, 35m before reset   Week 31% · resets Mon 9am   Context 72%  [Save to NOTES.md]
 RO Usage: 5h 100% · resets 3:40pm   On credits · ~$2.40 this session · ~$38.20 this month   Context 88%  [Save notes and start fresh]
 ```
 

@@ -160,7 +160,7 @@ function limitSegment(l: Limit, now: number): Segment {
   if (l.percentUsed >= 100) return { text: `${label}${reset}`, color: 'error' }
   const atMs = runsOutAt(l, now)
   if (atMs !== null) {
-    return { text: `${label} · hits limit ~${clockTime(atMs)}, ${duration(resetMs - atMs)} before reset`, color: 'warning' }
+    return { text: `${label} · ~${clockTime(atMs)}, ${duration(resetMs - atMs)} before reset`, color: 'warning' }
   }
   return { text: `${label}${reset}` }
 }

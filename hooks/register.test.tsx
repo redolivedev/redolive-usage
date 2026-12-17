@@ -121,7 +121,7 @@ test('limits show reset times and a pace forecast, and no token totals', async (
 
   for (const surface of ['terminal', 'desktop'] as const) {
     const { ui, texts, button } = await bandTexts($, surface)
-    expect(texts[0]).toBe('RO Usage: 5h 90% · hits limit ~12:13pm, 2h 47m before reset')
+    expect(texts[0]).toBe('RO Usage: 5h 90% · ~12:13pm, 2h 47m before reset')
     expect(texts[1]).toMatch(/^Week 31% · resets \w{3} 12pm$/)
     expect(texts[2]).toBe('Context 34%')
     expect(texts.join(' ')).not.toMatch(/Tokens|This session|On credits/)
