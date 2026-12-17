@@ -43,6 +43,6 @@ export type Folder = {
 
 declare module 'claude-code' {
   interface PluginState {
-    'matt-token-burn-rate': { snapshot: Snapshot | null; credits: Credits | null; folder: Folder | null; compactWindow: CompactWindow | null }
+    'redolive-usage': { snapshot: Snapshot | null; credits: Credits | null; folder: Folder | null; compactWindow: CompactWindow | null }
   }
 }

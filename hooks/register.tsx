@@ -3,10 +3,10 @@ import type { EngineInterface, Register, SessionCost, SessionContextUsage, Sessi
 
 import type { CompactWindow, Credits, Folder, Limit, Snapshot } from '../types'
 
-const snapshot = atom({ plugin: 'matt-token-burn-rate', key: 'snapshot' } as const, null as Snapshot | null)
-const credits = atom({ plugin: 'matt-token-burn-rate', key: 'credits' } as const, null as Credits | null)
-const folder = atom({ plugin: 'matt-token-burn-rate', key: 'folder' } as const, null as Folder | null)
-const compactWindow = atom({ plugin: 'matt-token-burn-rate', key: 'compactWindow' } as const, null as CompactWindow | null)
+const snapshot = atom({ plugin: 'redolive-usage', key: 'snapshot' } as const, null as Snapshot | null)
+const credits = atom({ plugin: 'redolive-usage', key: 'credits' } as const, null as Credits | null)
+const folder = atom({ plugin: 'redolive-usage', key: 'folder' } as const, null as Folder | null)
+const compactWindow = atom({ plugin: 'redolive-usage', key: 'compactWindow' } as const, null as CompactWindow | null)
 
 const LIMIT_LABELS: Record<string, string> = {
   five_hour: '5h',

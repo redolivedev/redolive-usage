@@ -1,4 +1,4 @@
-# matt-token-burn-rate
+# redolive-usage (Token Burn Rate)
 
 Keeps a line just above the message box in Claude Code that shows where you stand on your usage limits, whether you're about to run out, and what you've spent on usage credits. It works in the desktop app's Code tab as well as the terminal, so you don't need a status line command.
 
@@ -42,7 +42,7 @@ Each session writes one small JSON file to `~/.claude/burn-ledger/<session id>.j
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install matt-token-burn-rate --marketplace redolivedev/matt-token-burn-rate
+/plugin install redolive-usage --marketplace redolivedev/redolive-usage
 ```
 
 Answer `y` to add the marketplace, then pick a scope (the user scope puts it in every session).
@@ -50,10 +50,10 @@ Answer `y` to add the marketplace, then pick a scope (the user scope puts it in 
 From a shell:
 
 ```
-claude plugin install matt-token-burn-rate --marketplace redolivedev/matt-token-burn-rate
+claude plugin install redolive-usage --marketplace redolivedev/redolive-usage
 ```
 
-In the desktop app, where `/plugin` doesn't run: click + next to the prompt box, then Plugins, Add marketplace with `redolivedev/matt-token-burn-rate`, then Add plugin. Start a new session to see the band.
+In the desktop app, where `/plugin` doesn't run: click + next to the prompt box, then Plugins, Add marketplace with `redolivedev/redolive-usage`, then Add plugin. Start a new session to see the band.
 
 Red Olive team members can also install it from the organization's plugin library in Claude.
 

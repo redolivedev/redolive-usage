@@ -1,12 +1,13 @@
 {
-  "name": "matt-token-burn-rate",
+  "name": "redolive-usage",
   "owner": {
     "name": "Red Olive"
   },
   "plugins": [
     {
-      "name": "matt-token-burn-rate",
+      "name": "redolive-usage",
       "source": "./"
     }
-  ]
+  ],
+  "description": "Red Olive's Claude Code plugins"
 }

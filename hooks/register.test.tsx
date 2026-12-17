@@ -10,7 +10,7 @@ const MINUTE = 60_000
 const HOUR = 60 * MINUTE
 
 const BAND = {
-  plugin: 'matt-token-burn-rate',
+  plugin: 'redolive-usage',
   component: 'AbovePrompt',
   props: {
     hasSurvey: false,
