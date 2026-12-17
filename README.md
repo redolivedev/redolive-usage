@@ -3,7 +3,7 @@
 Keeps a line just above the message box in Claude Code that shows where you stand on your usage limits, whether you're about to run out, and what you've spent on usage credits. It works in the desktop app's Code tab as well as the terminal, so you don't need a status line command.
 
 ```
-RO Usage: 5h 62% · resets 3:40pm   Week 31% · resets Mon 9am   Context 34%
+RO Usage: 5h 62% · resets 3:40pm   Week 31% · resets Mon 9am   Context 34%  [Save to NOTES.md]
 ```
 
 As things get tight:
@@ -21,11 +21,11 @@ RO Usage: 5h 100% · resets 3:40pm   On credits · ~$2.40 this session · ~$38.2
 - **Spend**: a Claude gateway's spend limit, where one is set.
 - **On credits**: shows when a 5-hour or weekly limit is used up and the session keeps spending. Usage credits are billed at API rates, the same rates the estimate uses, so the figure is close, but it's still an estimate, not your bill. Your real credit spend is in Settings > Usage on claude.ai (or Organization settings > Usage). If credits aren't turned on, a used-up limit shows "Limit reached".
 - **Credits this month**: when you're back under your limits, a dim line keeps this month's credit total, if there is one.
-- **Context**: how full the conversation is, measured the way the app measures it: against the window where Claude compacts (400K on Opus 5.5), not the model's whole 1M. It turns yellow at 70% and red at 85%.
+- **Context**: how full the conversation is, measured the way the app measures it: against the window where Claude compacts (400K on Opus 5.5), not the model's whole 1M. It turns yellow at 70% and red at 85%, which is when to save your notes and start a fresh session.
 
 ## The notes button
 
-At 70% context the band adds a button that puts a request in your message box. It asks Claude to update NOTES.md in two parts. "Where it stands" (today's date, what's done, what's next) is rewritten each time and kept under half a page. "Decisions" gets each new decision as a dated line with the reason, and earlier ones are never deleted or reworded, so a long run doesn't lose them the way a summary of a summary would. You press send. At 85% the button becomes "Save notes and start fresh", which also asks Claude to say when it's safe to start a new session. If the folder has no NOTES.md, the button offers to start one.
+The band always has a button that puts a request in your message box, so you can save your notes before you close a session, not only when the context is filling. It asks Claude to update NOTES.md in two parts. "Where it stands" (today's date, what's done, what's next) is rewritten each time and kept under half a page. "Decisions" gets each new decision as a dated line with the reason, and earlier ones are never deleted or reworded, so a long run doesn't lose them the way a summary of a summary would. You press send. At 85% the button becomes "Save notes and start fresh", which also asks Claude to say when it's safe to start a new session. If the folder has no NOTES.md, the button offers to start one.
 
 The button appears only in a real project folder, not in a scratch workspace, your home folder or a temp folder.
 

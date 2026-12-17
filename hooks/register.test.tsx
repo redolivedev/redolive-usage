@@ -125,7 +125,7 @@ test('limits show reset times and a pace forecast, and no token totals', async (
     expect(texts[1]).toMatch(/^Week 31% · resets \w{3} 12pm$/)
     expect(texts[2]).toBe('Context 34%')
     expect(texts.join(' ')).not.toMatch(/Tokens|This session|On credits/)
-    expect(button).toBeUndefined()
+    expect(button?.props.label).toBe('Start NOTES.md')
     await ui.unmount()
   }
 })
@@ -206,14 +206,15 @@ test('without plan limits the session estimate is the spend', async ($, on) => {
   await ui.unmount()
 })
 
-test('a filling context offers to update NOTES.md', async ($, on) => {
+test('the notes button is always there in a project, and asks to start fresh as context fills', async ($, on) => {
   const files = new Map<string, File>([[`${PROJECT}/NOTES.md`, { text: '# Notes', mtimeMs: DEC_3 }]])
   const { filled } = engine(on, files, { ms: DEC_3 })
   await $.session.start({ cwd: PROJECT, surface: 'desktop', isInteractive: true })
 
-  await $.session.measure(measure(1, [], 69))
+  // Low context: still offered, so notes can be saved before closing the session.
+  await $.session.measure(measure(1, [], 12))
   let { ui, button } = await bandTexts($, 'desktop')
-  expect(button).toBeUndefined()
+  expect(button?.props.label).toBe('Save to NOTES.md')
   await ui.unmount()
 
   await $.session.measure(measure(2, [], 72))

@@ -27,7 +27,7 @@ const WARN_FROM_PERCENT = 50
 /** The forecast must run out this long before the reset, so it doesn't flicker between warning and not. */
 const WARN_MARGIN_MS = 30 * 60 * 1000
 
-/** Context fill at which the band offers to save notes, and to save them and start fresh. */
+/** Context fill at which the band turns yellow, and red with the button asking to save notes and start fresh. */
 const NOTES_AT = 70
 const FRESH_AT = 85
 
@@ -410,7 +410,8 @@ export const register: Register = on => {
     if (ctx !== null) {
       segments.push({ text: `Context ${ctx}%`, color: ctx >= FRESH_AT ? 'error' : ctx >= NOTES_AT ? 'warning' : undefined })
     }
-    const notes = ctx !== null && ctx >= NOTES_AT && f?.canKeepNotes ? notesPrompt(f.hasNotes, ctx >= FRESH_AT) : null
+    // Always offered in a project folder, so notes can be saved before closing a session, not only as context fills.
+    const notes = f?.canKeepNotes ? notesPrompt(f.hasNotes, ctx !== null && ctx >= FRESH_AT) : null
 
     return (
       <Box flexDirection="row" flexWrap="wrap">
