@@ -17,7 +17,7 @@ RO Usage: 5h 100% · resets 3:40pm   On credits · ~$2.40 this session · ~$38.2
 
 - **RO** (Red Olive) starts the band, as plain text so it shows on every surface.
 
-- **5h / Week**: how much of each plan limit is used and when it resets. These are account-wide. Once a window is at least half used, the band works out your average pace in that window. If at that pace you'll run out at least 30 minutes before the reset, the limit turns yellow and shows roughly when you'll run out and how long before the reset that is. Otherwise it just shows the reset time. Plans that report no limits (an API key, a cloud provider) show the session's estimated cost instead.
+- **5h / Week**: how much of each plan limit is used and when it resets. These are account-wide. Once a window is at least 75% used, the band works out your average pace in that window. If at that pace you'll run out at least 30 minutes before the reset, the limit turns yellow and shows roughly when you'll run out and how long before the reset that is. Otherwise it just shows the reset time. Plans that report no limits (an API key, a cloud provider) show the session's estimated cost instead.
 - **Spend**: a Claude gateway's spend limit, where one is set.
 - **On credits**: shows when a 5-hour or weekly limit is used up and the session keeps spending. Usage credits are billed at API rates, the same rates the estimate uses, so the figure is close, but it's still an estimate, not your bill. Your real credit spend is in Settings > Usage on claude.ai (or Organization settings > Usage). If credits aren't turned on, a used-up limit shows "Limit reached".
 - **Credits this month**: when you're back under your limits, a dim line keeps this month's credit total, if there is one.

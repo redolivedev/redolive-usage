@@ -140,6 +140,12 @@ test('an early or near-reset forecast does not warn', async ($, on) => {
   expect(band.texts[0]).toBe('RO Usage: 5h 21% · resets 4pm')
   await band.ui.unmount()
 
+  // 70% an hour in runs out hours before the 4pm reset, but under 75% used it stays quiet.
+  await $.session.measure(measure(1, [{ kind: 'five_hour', percentUsed: 70, resetsAt: iso(reset) }], 10))
+  band = await bandTexts($, 'desktop')
+  expect(band.texts[0]).toBe('RO Usage: 5h 70% · resets 4pm')
+  await band.ui.unmount()
+
   // 63% three hours in runs out ~14m before the 2pm reset: within the 30m margin, so no warning.
   await $.session.measure(measure(1, [{ kind: 'five_hour', percentUsed: 63, resetsAt: iso(DEC_3 + 2 * HOUR) }], 10))
   band = await bandTexts($, 'desktop')

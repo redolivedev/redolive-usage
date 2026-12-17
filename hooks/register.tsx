@@ -22,8 +22,8 @@ const WINDOW_MS: Record<string, number> = {
 }
 /** Too early in a window to forecast from its average pace. */
 const MIN_ELAPSED_MS = 15 * 60 * 1000
-/** Below half used, the average pace so far says too little to warn on (21% an hour in read as "hits limit"). */
-const WARN_FROM_PERCENT = 50
+/** Below three quarters used there is still room to slow down, and the forecast often lands after the working day. */
+const WARN_FROM_PERCENT = 75
 /** The forecast must run out this long before the reset, so it doesn't flicker between warning and not. */
 const WARN_MARGIN_MS = 30 * 60 * 1000
 
