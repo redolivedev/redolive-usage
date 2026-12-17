@@ -1,0 +1,12 @@
+{
+  "name": "matt-token-burn-rate",
+  "owner": {
+    "name": "Red Olive"
+  },
+  "plugins": [
+    {
+      "name": "matt-token-burn-rate",
+      "source": "./"
+    }
+  ]
+}

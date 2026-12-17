@@ -1,0 +1,7 @@
+{
+  "name": "matt-token-burn-rate",
+  "version": "0.6.6",
+  "description": "Always-visible band above the prompt: where you stand on your usage limits, when you'll hit them, what you've spent on usage credits, and a nudge to save notes as the context fills",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}
