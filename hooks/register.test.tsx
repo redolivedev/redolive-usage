@@ -233,7 +233,11 @@ test('the notes button is always there in a project, and asks to start fresh as 
   expect(button?.props.label).toBe('Save notes and start fresh')
   await ui.press({ key: 'notes' })
   await ui.unmount()
-  expect(filled[2]).toMatch(/Then tell me it's safe to start a fresh session\.$/)
+  expect(filled[2]).toContain("Then tell me it's safe to start a fresh session.")
+  // Last, so the reply is written before the clear lands.
+  expect(filled[2]).toMatch(/clear this session by calling the clear_session tool with session_id "self", if you have it\.$/)
+  // Only the start-fresh button clears; the plain save button never does.
+  expect(filled[0]).not.toContain('clear_session')
 })
 
 test('context reads against the compaction window, as the app shows it', async ($, on) => {

@@ -309,7 +309,9 @@ function notesPrompt(hasNotes: boolean, isFresh: boolean): { label: string; text
   if (isFresh) {
     return {
       label: 'Save notes and start fresh',
-      text: `${ask} Then tell me it's safe to start a fresh session.`,
+      // The tool clears the session once the turn ends, so the reply comes first. Where it
+      // isn't there (a terminal session), the reply alone tells the person to start fresh.
+      text: `${ask} Then tell me it's safe to start a fresh session. After that, as the very last thing you do, clear this session by calling the clear_session tool with session_id "self", if you have it.`,
     }
   }
   return { label: hasNotes ? 'Save to NOTES.md' : 'Start NOTES.md', text: ask }
